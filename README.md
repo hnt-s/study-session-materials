@@ -1,6 +1,6 @@
 ## About this repository
 
-This repository stores materials for **reading circles** (輪読会) and **study sessions** (勉強会).
+This repository stores materials for **reading circles** (輪読会) and **study sessions** (勉強会) with my friends.
 
 | Folder | Contents |
 |--------|----------|
